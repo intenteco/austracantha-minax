@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 180672,
-    "path": "\\\\?\\C:\\github\\eco-intent\\austracantha-minax\\dist\\austracantha-minax.10d",
+    "path": "\\/?/<workspace>/eco-intent/austracantha-minax/dist/austracantha-minax.10d",
     "sha256": "5c84009a94b83486c15d3d58948adaab53adb0bcde01cfff630a368198abfb2d"
   },
   "textures": {

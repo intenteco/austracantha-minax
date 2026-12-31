@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/austracantha-minax"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/austracantha-minax"
 "@type": "HypermediaAssetManifest"
 name: "austracantha-minax"
 slug: "austracantha-minax"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:892e50e2cb2a1b944393cea9afca35fc537081d2ec58048a4f76f41d318c92b3"
   pre_upgrade_sha256: "892e50e2cb2a1b944393cea9afca35fc537081d2ec58048a4f76f41d318c92b3"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0091, -0.0004, -0.0063]
+  aabb_max_m: [0.0091, 0.0119, 0.0069]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
