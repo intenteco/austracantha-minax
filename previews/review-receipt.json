@@ -19,7 +19,7 @@
       0.005750000011175871,
       0.0002999999560415745
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 1,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11200,
     "vertex_count": 5700,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 180672,
-    "path": "\\/?/<workspace>/eco-intent/austracantha-minax/dist/austracantha-minax.10d",
-    "sha256": "5c84009a94b83486c15d3d58948adaab53adb0bcde01cfff630a368198abfb2d"
+    "bytes": 1721664,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\austracantha-minax\\subd\\export\\austracantha-minax-pbr.10d",
+    "sha256": "c64ca6c63885f273b45573ab017bae32e90571440f46c8c782fbeff1fc4bace5"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 158505,
+      "bytes": 4787577,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.03616269305348396,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "64481e65d6bea2c7b888e44eb638f392b04602ad7e6447969cf69fcf4f8fccb5",
+      "sha256": "64a05ba079754121d882445474004d23cc732aa25bae8d6ae27c6aa57b429b08",
       "width": 2048
     },
     {
-      "bytes": 167637,
+      "bytes": 4785381,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.03616269305348396,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "569789b13c13dfbd8688f6b6453cd6c0f256920feb1f83482bd2a960b791793e",
+      "sha256": "74adc321a5b7ed6906cf020dafff9dbbfc90e7acd7abd3345f01efc11e2dc9f8",
       "width": 2048
     },
     {
-      "bytes": 175963,
+      "bytes": 4789889,
       "camera_distance_applied": 0.05000000074505806,
       "camera_distance_requested": 0.03616269305348396,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "9f1385e03966faa5ba4d7d8a4eb3668b794f38b075ebfd22a93e113f8f39fc77",
+      "sha256": "c1d6b784c5de27b2b920a4821b36454c72a5e5ae66a2838a62687214072f737f",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-18",
-  "slug": "austracantha-minax",
-  "inspected_by_generator": false
+  ]
 }
